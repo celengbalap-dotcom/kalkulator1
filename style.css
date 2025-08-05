@@ -1,0 +1,85 @@
+body{
+    display: flex ;
+    justify-content: center ;
+    align-items: center ;
+    height: 100vh;
+    background-color: wheat;
+     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+
+}
+
+.kalkulator{
+    width: 200px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px(rgb (0, 0, 0.1));
+    padding: 20px;
+}
+
+#display{
+    width: 200px;
+    height: 100px;
+    margin-bottom: 25px;
+    font-size: 28px;
+    text-align: center;
+    padding: 10px;
+    border:1px solid white ;
+    border-radius: 5px;
+
+}
+
+
+.button{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:10px;
+    padding: 15px;
+    margin-right: 2px;
+    margin-bottom: 5px;
+    border:1px solid;
+    border-radius: 5px;
+    background-color: whitesmoke;
+    cursor: pointer;
+
+}
+.button button {
+    display: flex;              /* Gunakan Flexbox */
+    justify-content: center;    /* Pusat horizontal */
+    align-items: center;        /* Pusat vertikal */
+    height: 50px;               /* Atur tinggi tombol */
+    font-size: 18px;            /* Ukuran teks (opsional) */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    cursor: pointer;
+}
+
+#btn1{
+    background-color: red;
+}
+
+
+.button:active{
+background-color: whitesmoke;
+
+}
+
+.operator{
+    background-color: azure;
+}
+
+.operator:active{
+    background-color: blueviolet;
+}
+
+.clear{
+    grid-column: span 4;
+    background-color: red;
+    color: white;
+    width: 100%;
+}
+
+.clear:active{
+    background-color: red;
+}
+

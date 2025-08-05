@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Mini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="Kalkulator">
+<input type="text" id="display1" >
+<input type="text" id="display2" >
+<input type="text" id="display" disabled >
+    <div class="button">
+    <button class="button" id="btn1" onclick="appendValue('1')">1</button>
+    <button class="button" onclick="appendValue('2')">2</button>
+    <button class="button" onclick="appendValue('3')">3</button>
+    <button class="button operator" onclick="calculate('/')">/</button>
+    <button class="button" onclick="appendValue('4')">4</button>
+    <button class="button" onclick="appendValue('5')">5</button>
+    <button class="button" onclick="appendValue('6')">6</button>
+     <button class="button operator" onclick="calculate('*')">X</button>
+    <button class="button" onclick="appendValue('7')">7</button>
+    <button class="button" onclick="appendValue('8')">8</button>
+    <button class="button" onclick="appendValue('9')">9</button>
+     <button class="button operator" onclick="calculate('-')">-</button>
+    <button class="button" onclick="appendValue('0')">0</button>
+      <button class="button" onclick="appendValue('.')">.</button>
+       <button class="button operator" onclick="calculate('+')">+</button>
+    <button class="button clear" onclick="clearDisplay()">Restart</button>
+    <button class="button clear" onclick="peringatan()">peringatan</button>
+    <button class="button clear" onclick="peringatan()">peringatan 1</button>
+    <button class="button clear" onclick="peringatan()">peringatan 2</button>
+    <button class="button clear" onclick="peringatan()">peringatan3 </button>
+    <button class="button clear" onclick="peringatan()">peringatan4</button>
+     <div>
+</div>
+
+
+<script >
+function appendValue(angka){
+    const tag =document.getElementById("display"); 
+    // <input type="text" id="display" disabled></input>
+    tag.value +=angka;
+    tag.value = '0'
+}
+
+function calculate(operasi){
+    var tag =document.getElementById("display"); 
+    const angka1 =document.getElementById("display1").value; 
+    const angka2 =document.getElementById("display2").value; 
+    var hasil;
+    if(operasi == '-'){
+        alert('-')
+        hasil = angka1 - angka2
+    }else if(operasi == '+'){
+        alert('+')
+        hasil = angka1 + angka2
+    }else if(operasi == '*'){
+        alert(operasi)
+        hasil = angka1 * angka2
+    }else if(operasi == '/'){
+        alert('/')
+        hasil = angka1 / angka2
+    }
+    tag.value = `hasil dari ${angka1} ${operasi} ${angka2} adalah ${hasil}`
+
+}
+
+function peringatan(){
+    alert('ini peringatan')
+}
+</script>
+</body>
+</html>
